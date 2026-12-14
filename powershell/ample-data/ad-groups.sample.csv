@@ -1,0 +1,5 @@
+GroupName,GroupScope,MemberCount,DisabledMembers
+IAM-Admins,Global,4,0
+VPN-Contractors,Global,12,3
+Legacy-App-Access,DomainLocal,0,0
+Helpdesk-Tier1,Global,8,1

@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+
+
+
+# Local secrets, logs, and raw exports
+.env
+*.log
+*.csv
+*.xlsx
+
+# Keep sample fixtures
+!*.sample.csv
+!sample_*.log
